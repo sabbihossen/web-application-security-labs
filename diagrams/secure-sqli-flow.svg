@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.h{font:700 22px Arial;fill:#111827}.s{font:14px Arial;fill:#475569}.bh{font:700 18px Arial;fill:#0f172a}.bt{font:14px Arial;fill:#334155}.line{stroke:#64748b;stroke-width:2.5;fill:none;marker-end:url(#arr)}.tag{font:12px Arial;fill:#64748b}</style>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<text x="48" y="55" class="h">Safer SQL query handling</text>
+<text x="48" y="82" class="s">Separate SQL structure from user-controlled values.</text>
+<path class="line" d="M255 252 L330 252"/>
+<text x="292.5" y="242.0" text-anchor="middle" class="tag">request</text>
+<path class="line" d="M560 252 L650 252"/>
+<text x="605.0" y="242.0" text-anchor="middle" class="tag">bound values</text>
+<path class="line" d="M860 252 L930 252"/>
+<text x="895.0" y="242.0" text-anchor="middle" class="tag">result</text>
+<rect x="45" y="190" width="210" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="63" y="224" class="bh">Client input</text>
+<text x="63" y="255" class="bt">Untrusted values</text>
+<rect x="330" y="190" width="230" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="348" y="224" class="bh">Validation</text>
+<text x="348" y="255" class="bt">Type and length</text>
+<text x="348" y="277" class="bt">Business rules</text>
+<rect x="650" y="190" width="210" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="668" y="224" class="bh">Parameterized query</text>
+<text x="668" y="255" class="bt">Fixed SQL structure</text>
+<text x="668" y="277" class="bt">Values bound separately</text>
+<rect x="930" y="190" width="220" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="948" y="224" class="bh">Database</text>
+<text x="948" y="255" class="bt">Least-privilege account</text>
+<text x="948" y="277" class="bt">Controlled result</text>
+</svg>

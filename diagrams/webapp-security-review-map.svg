@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.h{font:700 22px Arial;fill:#111827}.s{font:14px Arial;fill:#475569}.bh{font:700 18px Arial;fill:#0f172a}.bt{font:14px Arial;fill:#334155}.line{stroke:#64748b;stroke-width:2.5;fill:none;marker-end:url(#arr)}.tag{font:12px Arial;fill:#64748b}</style>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<text x="48" y="55" class="h">Web application security review map</text>
+<text x="48" y="82" class="s">A portfolio-level view of the reviewed areas and outputs.</text>
+<path class="line" d="M280 252 L345 252"/>
+<text x="312.5" y="242.0" text-anchor="middle" class="tag">trace data</text>
+<path class="line" d="M580 252 L645 252"/>
+<text x="612.5" y="242.0" text-anchor="middle" class="tag">test safely</text>
+<path class="line" d="M880 252 L945 252"/>
+<text x="912.5" y="242.0" text-anchor="middle" class="tag">document</text>
+<rect x="45" y="180" width="235" height="145" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="63" y="214" class="bh">Entry points</text>
+<text x="63" y="245" class="bt">Forms and API input</text>
+<text x="63" y="267" class="bt">User-controlled values</text>
+<rect x="345" y="180" width="235" height="145" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="363" y="214" class="bh">Review controls</text>
+<text x="363" y="245" class="bt">Validation</text>
+<text x="363" y="267" class="bt">Secure processing</text>
+<text x="363" y="289" class="bt">Output encoding</text>
+<rect x="645" y="180" width="235" height="145" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="663" y="214" class="bh">Lab validation</text>
+<text x="663" y="245" class="bt">PyGoat SQLi workflow</text>
+<text x="663" y="267" class="bt">SSTI concepts and method</text>
+<rect x="945" y="180" width="210" height="145" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="963" y="214" class="bh">Deliverables</text>
+<text x="963" y="245" class="bt">Evidence index</text>
+<text x="963" y="267" class="bt">Remediation guidance</text>
+</svg>

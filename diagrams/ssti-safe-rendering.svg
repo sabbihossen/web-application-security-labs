@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.h{font:700 22px Arial;fill:#111827}.s{font:14px Arial;fill:#475569}.bh{font:700 18px Arial;fill:#0f172a}.bt{font:14px Arial;fill:#334155}.line{stroke:#64748b;stroke-width:2.5;fill:none;marker-end:url(#arr)}.tag{font:12px Arial;fill:#64748b}</style>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<text x="48" y="55" class="h">SSTI: safe template rendering</text>
+<text x="48" y="82" class="s">Keep template source trusted; pass user content as data.</text>
+<path class="line" d="M275 252 L350 252"/>
+<text x="312.5" y="242.0" text-anchor="middle" class="tag">value</text>
+<path class="line" d="M600 252 L700 252"/>
+<text x="650.0" y="242.0" text-anchor="middle" class="tag">render</text>
+<path class="line" d="M910 252 L1010 252"/>
+<text x="960.0" y="242.0" text-anchor="middle" class="tag">HTML</text>
+<rect x="45" y="190" width="230" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="63" y="224" class="bh">User input</text>
+<text x="63" y="255" class="bt">Search term</text>
+<text x="63" y="277" class="bt">Untrusted data</text>
+<rect x="350" y="190" width="250" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="368" y="224" class="bh">Application</text>
+<text x="368" y="255" class="bt">Predefined template</text>
+<text x="368" y="277" class="bt">Variable binding</text>
+<rect x="700" y="190" width="210" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="718" y="224" class="bh">Template engine</text>
+<text x="718" y="255" class="bt">Escaping enabled</text>
+<text x="718" y="277" class="bt">No dynamic source</text>
+<rect x="1010" y="190" width="150" height="125" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1028" y="224" class="bh">Output</text>
+<text x="1028" y="255" class="bt">Rendered page</text>
+<text x="1028" y="277" class="bt">Safe text</text>
+</svg>
